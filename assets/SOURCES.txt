@@ -1,0 +1,3 @@
+Product images: https://dummyjson.com/docs/products
+AirPods Max product image: https://www.apple.com/airpods-max/
+Inter font: see INTER-LICENSE.txt

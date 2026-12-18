@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fa">
+  <meta name="description" content="Вольт — магазин электроники и аксессуаров.">
+  <title>Вольт — магазин электроники</title>
+  <link rel="icon" href="assets/volt.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="shop.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к содержимому</a>
+  <header class="header">
+    <div class="shell header-layout">
+      <a class="brand" href="./" aria-label="Вольт — главная"><img src="assets/volt.svg" alt="" width="34" height="34"><span>Вольт<span class="brand-dot">.</span></span></a>
+      <form class="search" role="search" data-search>
+        <span data-icon="search"></span>
+        <input type="search" name="query" placeholder="Поиск по магазину" aria-label="Поиск по магазину" maxlength="100">
+        <button type="submit" class="search-submit">Найти</button>
+      </form>
+      <div class="header-actions"><div class="account-links" data-account-links></div>
+      <button class="cart-button" type="button" data-open-cart aria-label="Корзина, 0 товаров">
+        <span data-icon="bag"></span><span class="cart-label">Корзина</span><span class="cart-count" data-count>0</span>
+      </button></div>
+    </div>
+    <div class="navigation">
+      <nav class="shell nav-links" aria-label="Категории товаров" data-nav></nav>
+    </div>
+  </header>
+
+  <main class="shell main" id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">На полной<br>громкости</h1>
+        <p>AirPods Max. Шумоподавление, объёмный звук и до 20 часов музыки.</p>
+        <button class="button hero-button" type="button" data-product="airpods-max">Смотреть наушники <span data-icon="arrow-right"></span></button>
+      </div>
+      <div class="hero-art">
+        <img src="assets/hero.webp" alt="Наушники AirPods Max в тёмном цвете" fetchpriority="high" width="645" height="725">
+      </div>
+    </section>
+
+    <section class="categories" aria-label="Быстрый выбор категории" data-tiles></section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <header class="catalog-head">
+        <div>
+          <h2 id="catalog-title">Каталог</h2>
+          <p class="results" data-results aria-live="polite"></p>
+        </div>
+        <label class="sort"><span class="sr-only">Сортировка</span>
+          <select data-sort>
+            <option value="featured">По популярности</option>
+            <option value="price-low">Сначала дешевле</option>
+            <option value="price-high">Сначала дороже</option>
+            <option value="name">По названию</option>
+          </select>
+          <span data-icon="chevron-down"></span>
+        </label>
+      </header>
+      <div class="product-grid" data-products></div>
+    </section>
+  </main>
+
+  <main class="shell main portal" data-portal hidden></main>
+
+  <footer class="footer"><div class="shell footer-layout">
+    <a class="brand" href="./"><img src="assets/volt.svg" alt="" width="28" height="28"><span>Вольт<span class="brand-dot">.</span></span></a>
+    <a href="#catalog" data-filter="all">Каталог техники</a>
+    <span>Демонстрационный магазин</span>
+  </div></footer>
+
+  <dialog class="dialog product-dialog" aria-label="Информация о товаре" data-detail></dialog>
+  <dialog class="dialog cart-dialog" aria-label="Корзина" data-cart></dialog>
+  <div class="toast" role="status" hidden data-toast></div>
+</body>
+</html>
